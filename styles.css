@@ -1,0 +1,31 @@
+body{
+    background-color:#f4f6f9;
+}
+
+.sidebar{
+    background-color:#1e293b;
+    min-height:100vh;
+    color:white;
+}
+
+.btn-menu{
+    background-color:#334155;
+    color:white;
+}
+
+.btn-menu:hover{
+    background-color:#475569;
+    color:white;
+}
+
+.gravedad-5{
+    background-color:#f8d7da !important;
+}
+
+.gravedad-4{
+    background-color:#fff3cd !important;
+}
+
+table{
+    background:white;
+}
